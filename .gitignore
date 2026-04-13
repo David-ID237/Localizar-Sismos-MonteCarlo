@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Conda / env
+env/
+*.yaml
+
+# Resultados pesados
+resultados/*
+!resultados/README.md
+
+# Figuras generadas (opcional si pesan mucho)
+*.png
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+
+# OS
+.DS_Store
